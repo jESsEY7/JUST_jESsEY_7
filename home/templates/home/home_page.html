@@ -2,21 +2,24 @@
 {% load static %}
 {% load wagtailcore_tags wagtailimages_tags %}
 
-{% block title %}{% if page.seo_title %}{{ page.seo_title }}{% else %}Jesse Kipyegon — Systems Architect &amp; Web Developer{% endif %}{% endblock %}
+{% block title %}{% if page.seo_title %}{{ page.seo_title }}{% else %}Jesse Kipyegon — Systems Architect &amp; Web
+Developer{% endif %}{% endblock %}
 {% block title_suffix %}{% endblock %}
 
 {% block meta_description %}
 {% if page.search_description %}
 <meta name="description" content="{{ page.search_description }}" />
 {% else %}
-<meta name="description" content="Portfolio of Jesse Kipyegon — Systems Architect and Web Developer in Nairobi, Kenya. Explore selected web development, AI, and digital product projects." />
+<meta name="description"
+  content="Portfolio of Jesse Kipyegon — Systems Architect and Web Developer in Nairobi, Kenya. Explore selected web development, AI, and digital product projects." />
 {% endif %}
 {% endblock %}
 
 {% block extra_meta %}
 <meta name="author" content="Jesse Kipyegon" />
 <meta property="og:title" content="Jesse Kipyegon — Systems Architect &amp; Web Developer" />
-<meta property="og:description" content="Building digital experiences, designing solutions and turning ideas into functional products. Explore selected projects and portfolio development services." />
+<meta property="og:description"
+  content="Building digital experiences, designing solutions and turning ideas into functional products. Explore selected projects and portfolio development services." />
 <meta property="og:type" content="website" />
 <meta name="twitter:card" content="summary_large_image" />
 {% endblock %}
@@ -3111,7 +3114,8 @@
         Building digital experiences, designing solutions and turning ideas into functional products.
       </p>
       <p class="projects-intro">
-        I believe great technology should do more than look good. It should solve problems, create opportunities and deliver meaningful experiences. Here are some of the digital projects I have worked on.
+        I believe great technology should do more than look good. It should solve problems, create opportunities and
+        deliver meaningful experiences. Here are some of the digital projects I have worked on.
       </p>
     </header>
 
@@ -3141,9 +3145,13 @@
 
     <div class="selected-projects-grid" id="selected-projects-grid">
       <!-- PROJECT 01: Netflow Kenya -->
-      <article class="project-card" data-project-id="netflow-kenya" data-categories="web-development ai-technology business-websites">
-        <a href="https://netflowkenya.com/" target="_blank" rel="noopener noreferrer" class="project-media-link" aria-label="View Netflow Kenya live website (opens in a new tab)">
-          <img src="{% static 'images/projects/netflow.webp' %}" alt="Screenshot of Netflow Kenya fiber internet website" width="1200" height="750" loading="lazy" decoding="async">
+      <article class="project-card" data-project-id="netflow-kenya"
+        data-categories="web-development ai-technology business-websites">
+        <a href="https://netflowkenya.com/" target="_blank" rel="noopener noreferrer" class="project-media-link"
+          aria-label="View Netflow Kenya live website (opens in a new tab)">
+          <img src="{% static 'images/projects/netflow.webp' %}"
+            alt="Screenshot of Netflow Kenya fiber internet website" width="1200" height="750" loading="lazy"
+            decoding="async">
           <div class="project-media-overlay" aria-hidden="true">
             <span class="project-hover-pill">View Project ↗</span>
           </div>
@@ -3155,7 +3163,8 @@
           </div>
           <h3 class="project-title">Netflow Kenya</h3>
           <p class="project-description">
-            An internet service provider web platform for Netflow Kenya, showcasing unlimited fiber plans, Kawangware coverage details, pricing tiers, customer testimonials, and an interactive FAQ.
+            An internet service provider web platform for Netflow Kenya, showcasing unlimited fiber plans, Kawangware
+            coverage details, pricing tiers, customer testimonials, and an interactive FAQ.
           </p>
           <div class="project-tags">
             <span class="tech-badge">Networking</span>
@@ -3165,7 +3174,8 @@
           <div class="project-footer">
             <a href="https://netflowkenya.com/" target="_blank" rel="noopener noreferrer" class="project-btn primary">
               <span>View Project</span>
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                aria-hidden="true">
                 <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3" />
               </svg>
             </a>
@@ -3177,9 +3187,13 @@
       </article>
 
       <!-- PROJECT 02: Sylvia Muchiri Aesthetics -->
-      <article class="project-card" data-project-id="sylvia-muchiri" data-categories="business-websites web-development">
-        <a href="https://sylviamuchiriaesthetics.beauty/" target="_blank" rel="noopener noreferrer" class="project-media-link" aria-label="View Sylvia Muchiri Aesthetics live website (opens in a new tab)">
-          <img src="{% static 'images/projects/sylvia.webp' %}" alt="Screenshot of Sylvia Muchiri Aesthetics luxury beauty and cosmetics website" width="1200" height="750" loading="lazy" decoding="async">
+      <article class="project-card" data-project-id="sylvia-muchiri"
+        data-categories="business-websites web-development">
+        <a href="https://sylviamuchiriaesthetics.beauty/" target="_blank" rel="noopener noreferrer"
+          class="project-media-link" aria-label="View Sylvia Muchiri Aesthetics live website (opens in a new tab)">
+          <img src="{% static 'images/projects/sylvia.webp' %}"
+            alt="Screenshot of Sylvia Muchiri Aesthetics luxury beauty and cosmetics website" width="1200" height="750"
+            loading="lazy" decoding="async">
           <div class="project-media-overlay" aria-hidden="true">
             <span class="project-hover-pill">View Project ↗</span>
           </div>
@@ -3191,7 +3205,8 @@
           </div>
           <h3 class="project-title">Sylvia Muchiri Aesthetics</h3>
           <p class="project-description">
-            A luxury beauty and cosmetics storefront in Nairobi featuring shoppable product highlights, a filterable catalog by category and undertone, treatments consultation cards, and an interactive Shade Studio Finder.
+            A luxury beauty and cosmetics storefront in Nairobi featuring shoppable product highlights, a filterable
+            catalog by category and undertone, treatments consultation cards, and an interactive Shade Studio Finder.
           </p>
           <div class="project-tags">
             <span class="tech-badge">Beauty</span>
@@ -3199,9 +3214,11 @@
             <span class="tech-badge">Web Design</span>
           </div>
           <div class="project-footer">
-            <a href="https://sylviamuchiriaesthetics.beauty/" target="_blank" rel="noopener noreferrer" class="project-btn primary">
+            <a href="https://sylviamuchiriaesthetics.beauty/" target="_blank" rel="noopener noreferrer"
+              class="project-btn primary">
               <span>View Project</span>
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                aria-hidden="true">
                 <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3" />
               </svg>
             </a>
@@ -3214,8 +3231,11 @@
 
       <!-- PROJECT 03: PodVault -->
       <article class="project-card" data-project-id="podvault" data-categories="ai-technology digital-products">
-        <a href="https://pod-vault.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-media-link" aria-label="View PodVault live website (opens in a new tab)">
-          <img src="{% static 'images/projects/podvault.webp' %}" alt="Screenshot of PodVault podcast knowledge repository web application" width="1200" height="750" loading="lazy" decoding="async">
+        <a href="https://pod-vault.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-media-link"
+          aria-label="View PodVault live website (opens in a new tab)">
+          <img src="{% static 'images/projects/podvault.webp' %}"
+            alt="Screenshot of PodVault podcast knowledge repository web application" width="1200" height="750"
+            loading="lazy" decoding="async">
           <div class="project-media-overlay" aria-hidden="true">
             <span class="project-hover-pill">View Project ↗</span>
           </div>
@@ -3227,7 +3247,8 @@
           </div>
           <h3 class="project-title">PodVault</h3>
           <p class="project-description">
-            An AI-powered podcast knowledge repository concept built to turn podcast listening into searchable, organized knowledge—combining curated discovery, topic filtering, creator directories, clubs, and playlists.
+            An AI-powered podcast knowledge repository concept built to turn podcast listening into searchable,
+            organized knowledge—combining curated discovery, topic filtering, creator directories, clubs, and playlists.
           </p>
           <div class="project-tags">
             <span class="tech-badge">Artificial Intelligence</span>
@@ -3235,9 +3256,11 @@
             <span class="tech-badge">Digital Product</span>
           </div>
           <div class="project-footer">
-            <a href="https://pod-vault.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-btn primary">
+            <a href="https://pod-vault.netlify.app/" target="_blank" rel="noopener noreferrer"
+              class="project-btn primary">
               <span>View Project</span>
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                aria-hidden="true">
                 <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3" />
               </svg>
             </a>
@@ -3248,10 +3271,13 @@
         </div>
       </article>
 
-      <!-- PROJECT 04: Muraguri -->
-      <article class="project-card" data-project-id="muraguri" data-categories="web-development">
-        <a href="https://muraguri.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-media-link" aria-label="View Muraguri live website (opens in a new tab)">
-          <img src="{% static 'images/projects/muraguri.webp' %}" alt="Screenshot of Emmanuel Ian Muraguri international relations digital portfolio" width="1200" height="750" loading="lazy" decoding="async">
+      <!-- PROJECT 04: Laura D -->
+      <article class="project-card" data-project-id="laura-d" data-categories="web-development">
+        <a href="https://laurad.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-media-link"
+          aria-label="View Laura D live website (opens in a new tab)">
+          <img src="{% static 'images/projects/laurad.webp' %}"
+            alt="Screenshot of Laura D editorial personal portfolio website" width="1200" height="750" loading="lazy"
+            decoding="async">
           <div class="project-media-overlay" aria-hidden="true">
             <span class="project-hover-pill">View Project ↗</span>
           </div>
@@ -3259,47 +3285,13 @@
         <div class="project-body">
           <div class="project-meta-row">
             <span class="project-index">Project 04</span>
-            <span class="project-category-label">Web Development · Digital Experience</span>
-          </div>
-          <h3 class="project-title">Muraguri</h3>
-          <p class="project-description">
-            An executive portfolio and digital profile created for International Relations Strategist Emmanuel Ian Muraguri, organizing policy expertise, career milestones, skill indicators, and filterable thought-leadership publications.
-          </p>
-          <div class="project-tags">
-            <span class="tech-badge">Web Development</span>
-            <span class="tech-badge">Digital Experience</span>
-            <span class="tech-badge">Portfolio</span>
-          </div>
-          <div class="project-footer">
-            <a href="https://muraguri.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-btn primary">
-              <span>View Project</span>
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
-                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3" />
-              </svg>
-            </a>
-            <button type="button" class="project-btn secondary explore-project-btn" data-project-id="muraguri">
-              <span>Explore Project</span>
-            </button>
-          </div>
-        </div>
-      </article>
-
-      <!-- PROJECT 05: Laura D -->
-      <article class="project-card" data-project-id="laura-d" data-categories="web-development">
-        <a href="https://laurad.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-media-link" aria-label="View Laura D live website (opens in a new tab)">
-          <img src="{% static 'images/projects/laurad.webp' %}" alt="Screenshot of Laura D editorial personal portfolio website" width="1200" height="750" loading="lazy" decoding="async">
-          <div class="project-media-overlay" aria-hidden="true">
-            <span class="project-hover-pill">View Project ↗</span>
-          </div>
-        </a>
-        <div class="project-body">
-          <div class="project-meta-row">
-            <span class="project-index">Project 05</span>
             <span class="project-category-label">Web Development · Portfolio Website</span>
           </div>
           <h3 class="project-title">Laura D</h3>
           <p class="project-description">
-            An editorial personal portfolio for Laura showcasing business development, innovation leadership, and program design—structured into numbered profile, archive, blueprint, credentials, and interactive contact sections.
+            An editorial personal portfolio for Laura showcasing business development, innovation leadership, and
+            program design—structured into numbered profile, archive, blueprint, credentials, and interactive contact
+            sections.
           </p>
           <div class="project-tags">
             <span class="tech-badge">Web Development</span>
@@ -3309,7 +3301,8 @@
           <div class="project-footer">
             <a href="https://laurad.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-btn primary">
               <span>View Project</span>
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                aria-hidden="true">
                 <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3" />
               </svg>
             </a>
@@ -3328,7 +3321,8 @@
           <span class="service-spotlight-kicker">Service Offering · Web Development</span>
           <h3>Portfolio Website Development</h3>
           <p>
-            Professional portfolio websites designed to showcase your skills, projects and personal brand. From elegant personal portfolios to fully customized, enterprise-level digital experiences.
+            Professional portfolio websites designed to showcase your skills, projects and personal brand. From elegant
+            personal portfolios to fully customized, enterprise-level digital experiences.
           </p>
           <div class="tech-stack" style="margin: 0;">
             <span class="tech-badge">Web Design</span>
@@ -3340,7 +3334,8 @@
         <div class="service-spotlight-actions">
           <a href="#contact" class="project-btn primary" style="padding: 0.85rem 1.75rem; font-size: 0.92rem;">
             <span>Start a Project</span>
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+              aria-hidden="true">
               <path d="M5 12h14M13 5l7 7-7 7" />
             </svg>
           </a>
@@ -3352,11 +3347,13 @@
 {% endcomment %}
 
 <!-- PROJECT DETAILS MODAL -->
-<div class="project-modal-overlay" id="project-modal-overlay" role="dialog" aria-modal="true" aria-labelledby="project-modal-title" hidden>
+<div class="project-modal-overlay" id="project-modal-overlay" role="dialog" aria-modal="true"
+  aria-labelledby="project-modal-title" hidden>
   <div class="project-modal">
     <div class="project-modal-media">
       <img id="project-modal-image" src="" alt="" width="1200" height="750">
-      <button type="button" class="project-modal-close" id="close-project-modal" aria-label="Close project details">✕</button>
+      <button type="button" class="project-modal-close" id="close-project-modal"
+        aria-label="Close project details">✕</button>
     </div>
     <div class="project-modal-body">
       <span class="project-modal-kicker" id="project-modal-kicker"></span>
@@ -3368,7 +3365,8 @@
       <div class="project-modal-actions">
         <a href="#" id="project-modal-live-link" target="_blank" rel="noopener noreferrer" class="project-btn primary">
           <span>View Project</span>
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+            aria-hidden="true">
             <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3" />
           </svg>
         </a>
@@ -3458,7 +3456,8 @@
               </button>
             </div>
             <p class="preview-text">
-              Professional portfolio websites designed to showcase your skills, projects and personal brand. From elegant personal portfolios to fully customized, enterprise-level digital experiences.
+              Professional portfolio websites designed to showcase your skills, projects and personal brand. From
+              elegant personal portfolios to fully customized, enterprise-level digital experiences.
             </p>
             <div class="tech-stack">
               <span class="tech-badge">Web Design</span>
@@ -3474,40 +3473,29 @@
             <div class="portfolio-examples-box">
               <div class="portfolio-examples-header">
                 <span class="portfolio-examples-title">Portfolios Built</span>
-                <span class="portfolio-examples-count">2 Live Portfolios</span>
+                <span class="portfolio-examples-count">Gallery</span>
               </div>
 
               <div class="portfolio-examples-list">
                 <div class="portfolio-example-item">
-                  <a href="https://muraguri.netlify.app/" target="_blank" rel="noopener noreferrer" class="portfolio-example-thumb" aria-label="View Muraguri portfolio website">
-                    <img src="{% static 'images/projects/muraguri.webp' %}" alt="Screenshot of Emmanuel Ian Muraguri international relations digital portfolio" width="1200" height="750" loading="lazy" decoding="async">
-                  </a>
-                  <div>
-                    <span class="portfolio-example-kicker">Web Development · Digital Experience</span>
-                    <div class="portfolio-example-name">Muraguri</div>
-                    <p class="portfolio-example-summary">
-                      Executive portfolio for International Relations Strategist Emmanuel Ian Muraguri featuring policy expertise, skill indicators, and filterable publications.
-                    </p>
-                    <div class="portfolio-example-actions">
-                      <a href="https://muraguri.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-btn primary">View Portfolio ↗</a>
-                      <button type="button" class="project-btn secondary explore-project-btn" data-project-id="muraguri">Explore</button>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="portfolio-example-item">
-                  <a href="https://laurad.netlify.app/" target="_blank" rel="noopener noreferrer" class="portfolio-example-thumb" aria-label="View Laura D portfolio website">
-                    <img src="{% static 'images/projects/laurad.webp' %}" alt="Screenshot of Laura D editorial personal portfolio website" width="1200" height="750" loading="lazy" decoding="async">
+                  <a href="https://laurad.netlify.app/" target="_blank" rel="noopener noreferrer"
+                    class="portfolio-example-thumb" aria-label="View Laura D portfolio website">
+                    <img src="{% static 'images/projects/laurad.webp' %}"
+                      alt="Screenshot of Laura D editorial personal portfolio website" width="1200" height="750"
+                      loading="lazy" decoding="async">
                   </a>
                   <div>
                     <span class="portfolio-example-kicker">Web Development · Portfolio Website</span>
                     <div class="portfolio-example-name">Laura D</div>
                     <p class="portfolio-example-summary">
-                      Editorial personal portfolio for Laura highlighting business development, innovation leadership, and program design across numbered sections.
+                      Editorial personal portfolio for Laura highlighting business development, innovation leadership,
+                      and program design across numbered sections.
                     </p>
                     <div class="portfolio-example-actions">
-                      <a href="https://laurad.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-btn primary">View Portfolio ↗</a>
-                      <button type="button" class="project-btn secondary explore-project-btn" data-project-id="laura-d">Explore</button>
+                      <a href="https://laurad.netlify.app/" target="_blank" rel="noopener noreferrer"
+                        class="project-btn primary">View Portfolio ↗</a>
+                      <button type="button" class="project-btn secondary explore-project-btn"
+                        data-project-id="laura-d">Explore</button>
                     </div>
                   </div>
                 </div>
@@ -3644,7 +3632,8 @@
               </button>
             </div>
             <p class="preview-text">
-              An internet service provider web platform for Netflow Kenya, showcasing unlimited fiber plans, Kawangware coverage details, pricing tiers, and interactive FAQs.
+              An internet service provider web platform for Netflow Kenya, showcasing unlimited fiber plans, Kawangware
+              coverage details, pricing tiers, and interactive FAQs.
             </p>
             <div class="tech-stack">
               <span class="tech-badge">Networking</span>
@@ -3654,8 +3643,11 @@
           </div>
 
           <div class="card-expanded">
-            <a href="https://netflowkenya.com/" class="pub-card-screenshot" target="_blank" rel="noopener noreferrer" aria-label="View Netflow Kenya live website">
-              <img src="{% static 'images/projects/netflow.webp' %}" alt="Screenshot of Netflow Kenya fiber internet website" width="1200" height="750" loading="lazy" decoding="async">
+            <a href="https://netflowkenya.com/" class="pub-card-screenshot" target="_blank" rel="noopener noreferrer"
+              aria-label="View Netflow Kenya live website">
+              <img src="{% static 'images/projects/netflow.webp' %}"
+                alt="Screenshot of Netflow Kenya fiber internet website" width="1200" height="750" loading="lazy"
+                decoding="async">
             </a>
             <p><strong>Unlimited fiber connectivity built for Nairobi homes and businesses.</strong></p>
 
@@ -3692,7 +3684,8 @@
               </button>
             </div>
             <p class="preview-text">
-              A luxury beauty and cosmetics web storefront in Nairobi featuring shoppable product highlights, undertone catalog filtering, treatments consultation, and a Shade Studio Finder.
+              A luxury beauty and cosmetics web storefront in Nairobi featuring shoppable product highlights, undertone
+              catalog filtering, treatments consultation, and a Shade Studio Finder.
             </p>
             <div class="tech-stack">
               <span class="tech-badge">Beauty</span>
@@ -3702,8 +3695,11 @@
           </div>
 
           <div class="card-expanded">
-            <a href="https://sylviamuchiriaesthetics.beauty/" class="pub-card-screenshot" target="_blank" rel="noopener noreferrer" aria-label="View Sylvia Muchiri Aesthetics live website">
-              <img src="{% static 'images/projects/sylvia.webp' %}" alt="Screenshot of Sylvia Muchiri Aesthetics luxury beauty and cosmetics website" width="1200" height="750" loading="lazy" decoding="async">
+            <a href="https://sylviamuchiriaesthetics.beauty/" class="pub-card-screenshot" target="_blank"
+              rel="noopener noreferrer" aria-label="View Sylvia Muchiri Aesthetics live website">
+              <img src="{% static 'images/projects/sylvia.webp' %}"
+                alt="Screenshot of Sylvia Muchiri Aesthetics luxury beauty and cosmetics website" width="1200"
+                height="750" loading="lazy" decoding="async">
             </a>
             <p><strong>Editorial luxury cosmetics storefront calibrated for Nairobi shoppers.</strong></p>
 
@@ -3715,7 +3711,8 @@
             </ul>
 
             <div class="card-action">
-              <a href="https://sylviamuchiriaesthetics.beauty/" class="action-btn" target="_blank" rel="noopener noreferrer">
+              <a href="https://sylviamuchiriaesthetics.beauty/" class="action-btn" target="_blank"
+                rel="noopener noreferrer">
                 <span>Visit Sylvia Aesthetics</span>
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                   <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3" />
@@ -3740,7 +3737,8 @@
               </button>
             </div>
             <p class="preview-text">
-              An AI-powered podcast knowledge repository concept built to transform podcast listening into searchable, organized knowledge with curated discovery, clubs, and playlists.
+              An AI-powered podcast knowledge repository concept built to transform podcast listening into searchable,
+              organized knowledge with curated discovery, clubs, and playlists.
             </p>
             <div class="tech-stack">
               <span class="tech-badge">Artificial Intelligence</span>
@@ -3750,8 +3748,11 @@
           </div>
 
           <div class="card-expanded">
-            <a href="https://pod-vault.netlify.app/" class="pub-card-screenshot" target="_blank" rel="noopener noreferrer" aria-label="View PodVault live website">
-              <img src="{% static 'images/projects/podvault.webp' %}" alt="Screenshot of PodVault podcast knowledge repository web application" width="1200" height="750" loading="lazy" decoding="async">
+            <a href="https://pod-vault.netlify.app/" class="pub-card-screenshot" target="_blank"
+              rel="noopener noreferrer" aria-label="View PodVault live website">
+              <img src="{% static 'images/projects/podvault.webp' %}"
+                alt="Screenshot of PodVault podcast knowledge repository web application" width="1200" height="750"
+                loading="lazy" decoding="async">
             </a>
             <p><strong>Where sound becomes intelligence — organized audio discovery.</strong></p>
 
@@ -4024,7 +4025,8 @@
           Building digital experiences, designing solutions and turning ideas into functional products.
         </p>
         <p class="projects-intro">
-          I believe great technology should do more than look good. It should solve problems, create opportunities and deliver meaningful experiences. Here are some of the digital projects I have worked on.
+          I believe great technology should do more than look good. It should solve problems, create opportunities and
+          deliver meaningful experiences. Here are some of the digital projects I have worked on.
         </p>
       </header>
 
@@ -4054,9 +4056,13 @@
 
       <div class="selected-projects-grid" id="selected-projects-grid">
         <!-- PROJECT 01: Netflow Kenya -->
-        <article class="project-card" data-project-id="netflow-kenya" data-categories="web-development ai-technology business-websites">
-          <a href="https://netflowkenya.com/" target="_blank" rel="noopener noreferrer" class="project-media-link" aria-label="View Netflow Kenya live website (opens in a new tab)">
-            <img src="{% static 'images/projects/netflow.webp' %}" alt="Screenshot of Netflow Kenya fiber internet website" width="1200" height="750" loading="lazy" decoding="async">
+        <article class="project-card" data-project-id="netflow-kenya"
+          data-categories="web-development ai-technology business-websites">
+          <a href="https://netflowkenya.com/" target="_blank" rel="noopener noreferrer" class="project-media-link"
+            aria-label="View Netflow Kenya live website (opens in a new tab)">
+            <img src="{% static 'images/projects/netflow.webp' %}"
+              alt="Screenshot of Netflow Kenya fiber internet website" width="1200" height="750" loading="lazy"
+              decoding="async">
             <div class="project-media-overlay" aria-hidden="true">
               <span class="project-hover-pill">View Project ↗</span>
             </div>
@@ -4068,7 +4074,8 @@
             </div>
             <h4 class="project-title">Netflow Kenya</h4>
             <p class="project-description">
-              An internet service provider web platform for Netflow Kenya, showcasing unlimited fiber plans, Kawangware coverage details, pricing tiers, customer testimonials, and an interactive FAQ.
+              An internet service provider web platform for Netflow Kenya, showcasing unlimited fiber plans, Kawangware
+              coverage details, pricing tiers, customer testimonials, and an interactive FAQ.
             </p>
             <div class="project-tags">
               <span class="tech-badge">Networking</span>
@@ -4078,7 +4085,8 @@
             <div class="project-footer">
               <a href="https://netflowkenya.com/" target="_blank" rel="noopener noreferrer" class="project-btn primary">
                 <span>View Project</span>
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                  aria-hidden="true">
                   <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3" />
                 </svg>
               </a>
@@ -4090,9 +4098,13 @@
         </article>
 
         <!-- PROJECT 02: Sylvia Muchiri Aesthetics -->
-        <article class="project-card" data-project-id="sylvia-muchiri" data-categories="business-websites web-development">
-          <a href="https://sylviamuchiriaesthetics.beauty/" target="_blank" rel="noopener noreferrer" class="project-media-link" aria-label="View Sylvia Muchiri Aesthetics live website (opens in a new tab)">
-            <img src="{% static 'images/projects/sylvia.webp' %}" alt="Screenshot of Sylvia Muchiri Aesthetics luxury beauty and cosmetics website" width="1200" height="750" loading="lazy" decoding="async">
+        <article class="project-card" data-project-id="sylvia-muchiri"
+          data-categories="business-websites web-development">
+          <a href="https://sylviamuchiriaesthetics.beauty/" target="_blank" rel="noopener noreferrer"
+            class="project-media-link" aria-label="View Sylvia Muchiri Aesthetics live website (opens in a new tab)">
+            <img src="{% static 'images/projects/sylvia.webp' %}"
+              alt="Screenshot of Sylvia Muchiri Aesthetics luxury beauty and cosmetics website" width="1200"
+              height="750" loading="lazy" decoding="async">
             <div class="project-media-overlay" aria-hidden="true">
               <span class="project-hover-pill">View Project ↗</span>
             </div>
@@ -4104,7 +4116,8 @@
             </div>
             <h4 class="project-title">Sylvia Muchiri Aesthetics</h4>
             <p class="project-description">
-              A luxury beauty and cosmetics storefront in Nairobi featuring shoppable product highlights, a filterable catalog by category and undertone, treatments consultation cards, and an interactive Shade Studio Finder.
+              A luxury beauty and cosmetics storefront in Nairobi featuring shoppable product highlights, a filterable
+              catalog by category and undertone, treatments consultation cards, and an interactive Shade Studio Finder.
             </p>
             <div class="project-tags">
               <span class="tech-badge">Beauty</span>
@@ -4112,9 +4125,11 @@
               <span class="tech-badge">Web Design</span>
             </div>
             <div class="project-footer">
-              <a href="https://sylviamuchiriaesthetics.beauty/" target="_blank" rel="noopener noreferrer" class="project-btn primary">
+              <a href="https://sylviamuchiriaesthetics.beauty/" target="_blank" rel="noopener noreferrer"
+                class="project-btn primary">
                 <span>View Project</span>
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                  aria-hidden="true">
                   <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3" />
                 </svg>
               </a>
@@ -4127,8 +4142,11 @@
 
         <!-- PROJECT 03: PodVault -->
         <article class="project-card" data-project-id="podvault" data-categories="ai-technology digital-products">
-          <a href="https://pod-vault.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-media-link" aria-label="View PodVault live website (opens in a new tab)">
-            <img src="{% static 'images/projects/podvault.webp' %}" alt="Screenshot of PodVault podcast knowledge repository web application" width="1200" height="750" loading="lazy" decoding="async">
+          <a href="https://pod-vault.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-media-link"
+            aria-label="View PodVault live website (opens in a new tab)">
+            <img src="{% static 'images/projects/podvault.webp' %}"
+              alt="Screenshot of PodVault podcast knowledge repository web application" width="1200" height="750"
+              loading="lazy" decoding="async">
             <div class="project-media-overlay" aria-hidden="true">
               <span class="project-hover-pill">View Project ↗</span>
             </div>
@@ -4140,7 +4158,9 @@
             </div>
             <h4 class="project-title">PodVault</h4>
             <p class="project-description">
-              An AI-powered podcast knowledge repository concept built to turn podcast listening into searchable, organized knowledge—combining curated discovery, topic filtering, creator directories, clubs, and playlists.
+              An AI-powered podcast knowledge repository concept built to turn podcast listening into searchable,
+              organized knowledge—combining curated discovery, topic filtering, creator directories, clubs, and
+              playlists.
             </p>
             <div class="project-tags">
               <span class="tech-badge">Artificial Intelligence</span>
@@ -4148,9 +4168,11 @@
               <span class="tech-badge">Digital Product</span>
             </div>
             <div class="project-footer">
-              <a href="https://pod-vault.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-btn primary">
+              <a href="https://pod-vault.netlify.app/" target="_blank" rel="noopener noreferrer"
+                class="project-btn primary">
                 <span>View Project</span>
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                  aria-hidden="true">
                   <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3" />
                 </svg>
               </a>
@@ -4161,10 +4183,13 @@
           </div>
         </article>
 
-        <!-- PROJECT 04: Muraguri -->
-        <article class="project-card" data-project-id="muraguri" data-categories="web-development">
-          <a href="https://muraguri.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-media-link" aria-label="View Muraguri live website (opens in a new tab)">
-            <img src="{% static 'images/projects/muraguri.webp' %}" alt="Screenshot of Emmanuel Ian Muraguri international relations digital portfolio" width="1200" height="750" loading="lazy" decoding="async">
+        <!-- PROJECT 04: Laura D -->
+        <article class="project-card" data-project-id="laura-d" data-categories="web-development">
+          <a href="https://laurad.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-media-link"
+            aria-label="View Laura D live website (opens in a new tab)">
+            <img src="{% static 'images/projects/laurad.webp' %}"
+              alt="Screenshot of Laura D editorial personal portfolio website" width="1200" height="750" loading="lazy"
+              decoding="async">
             <div class="project-media-overlay" aria-hidden="true">
               <span class="project-hover-pill">View Project ↗</span>
             </div>
@@ -4172,47 +4197,13 @@
           <div class="project-body">
             <div class="project-meta-row">
               <span class="project-index">Project 04</span>
-              <span class="project-category-label">Web Development · Digital Experience</span>
-            </div>
-            <h4 class="project-title">Muraguri</h4>
-            <p class="project-description">
-              An executive portfolio and digital profile created for International Relations Strategist Emmanuel Ian Muraguri, organizing policy expertise, career milestones, skill indicators, and filterable thought-leadership publications.
-            </p>
-            <div class="project-tags">
-              <span class="tech-badge">Web Development</span>
-              <span class="tech-badge">Digital Experience</span>
-              <span class="tech-badge">Portfolio</span>
-            </div>
-            <div class="project-footer">
-              <a href="https://muraguri.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-btn primary">
-                <span>View Project</span>
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
-                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3" />
-                </svg>
-              </a>
-              <button type="button" class="project-btn secondary explore-project-btn" data-project-id="muraguri">
-                <span>Explore Project</span>
-              </button>
-            </div>
-          </div>
-        </article>
-
-        <!-- PROJECT 05: Laura D -->
-        <article class="project-card" data-project-id="laura-d" data-categories="web-development">
-          <a href="https://laurad.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-media-link" aria-label="View Laura D live website (opens in a new tab)">
-            <img src="{% static 'images/projects/laurad.webp' %}" alt="Screenshot of Laura D editorial personal portfolio website" width="1200" height="750" loading="lazy" decoding="async">
-            <div class="project-media-overlay" aria-hidden="true">
-              <span class="project-hover-pill">View Project ↗</span>
-            </div>
-          </a>
-          <div class="project-body">
-            <div class="project-meta-row">
-              <span class="project-index">Project 05</span>
               <span class="project-category-label">Web Development · Portfolio Website</span>
             </div>
             <h4 class="project-title">Laura D</h4>
             <p class="project-description">
-              An editorial personal portfolio for Laura showcasing business development, innovation leadership, and program design—structured into numbered profile, archive, blueprint, credentials, and interactive contact sections.
+              An editorial personal portfolio for Laura showcasing business development, innovation leadership, and
+              program design—structured into numbered profile, archive, blueprint, credentials, and interactive contact
+              sections.
             </p>
             <div class="project-tags">
               <span class="tech-badge">Web Development</span>
@@ -4220,9 +4211,11 @@
               <span class="tech-badge">Editorial UX</span>
             </div>
             <div class="project-footer">
-              <a href="https://laurad.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-btn primary">
+              <a href="https://laurad.netlify.app/" target="_blank" rel="noopener noreferrer"
+                class="project-btn primary">
                 <span>View Project</span>
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                  aria-hidden="true">
                   <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3" />
                 </svg>
               </a>
@@ -5059,23 +5052,8 @@
         ],
         tags: ['Artificial Intelligence', 'SaaS', 'Digital Product', 'Audio Intelligence']
       },
-      'muraguri': {
-        kicker: 'Project 04 · Web Development · Digital Experience',
-        title: 'Muraguri',
-        url: 'https://muraguri.netlify.app/',
-        image: "{% static 'images/projects/muraguri.webp' %}",
-        imageAlt: 'Screenshot of Emmanuel Ian Muraguri international relations digital portfolio',
-        overview: 'An executive portfolio and digital profile for International Relations Strategist Emmanuel Ian Muraguri (EIM), presenting policy advisory expertise, career milestones, and thought leadership in a cohesive dark glassmorphic interface.',
-        highlights: [
-          'Floating pill navigation and glassmorphic profile overview card',
-          'Structured Core Expertise, Professional Experience, and Education & Credentials sections',
-          'Visual proficiency indicators for policy analysis, geopolitical research, and diplomatic skills',
-          'Category-filterable Publications & Thought Leadership showcase (Research Paper, Policy Brief, Speech, Interview)'
-        ],
-        tags: ['Web Development', 'Digital Experience', 'Portfolio']
-      },
       'laura-d': {
-        kicker: 'Project 05 · Web Development · Portfolio Website',
+        kicker: 'Project 04 · Web Development · Portfolio Website',
         title: 'Laura D',
         url: 'https://laurad.netlify.app/',
         image: "{% static 'images/projects/laurad.webp' %}",
